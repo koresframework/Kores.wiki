@@ -15,7 +15,7 @@ TypeDeclaration decl = aClass(PUBLIC, "com.MyClass");
 ```
 
 **Fields**
-``java
+```java
 // Create source code of class
 CodeSource source = sourceOfParts(
   // PRIVATE | FINAL - private final field (modifier)
