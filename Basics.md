@@ -1,7 +1,7 @@
 # Static imports used:
 ```java
 import static com.github.jonathanxd.codeapi.CodeAPI.*;
-import static com.github.jonathanxd.codeapi.literals.Literals.*;
+import static com.github.jonathanxd.codeapi.literal.Literals.*;
 import static com.github.jonathanxd.codeapi.helper.PredefinedTypes.*;
 import static java.lang.reflect.Modifier.*;
 ```
