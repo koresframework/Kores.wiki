@@ -2,7 +2,7 @@
 ```java
 import static com.github.jonathanxd.codeapi.CodeAPI.*;
 import static com.github.jonathanxd.codeapi.literal.Literals.*;
-import static com.github.jonathanxd.codeapi.helper.PredefinedTypes.*;
+import static com.github.jonathanxd.codeapi.PredefinedTypes.*;
 import static java.lang.reflect.Modifier.*;
 ```
 
