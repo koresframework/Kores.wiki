@@ -1,3 +1,5 @@
+**Outdated**
+
 # Static imports used:
 ```java
 import static com.github.jonathanxd.codeapi.CodeAPI.*;
