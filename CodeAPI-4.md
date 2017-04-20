@@ -19,6 +19,7 @@ We will periodically release `nightlies` and `snapshots`.
 We are introducing dynamic builder classes, we don't want to keep this system in the official release, it is temporary, but can be permanent if we can improve the performance. The current builder generator system (used in `CodeAPI 3`) is not public, then you can not contribute to the project since you are not able to generate builders for your classes, we want to change this, we need to change this. We planned to use `BuilderGenerator`, which is public and intended to be used in CodeAPI, but because of some problems that we found during implementation - kapt generating methods that is not needed, problems with wildcard that will be hard to resolve because kotlin generate strange java stubs (why Kotlin generate a method returning a `List<CodePart>` for properties of type `List<? extends CodePart>`, obs: it is not allowed in Java).
 
 I know, after reading that, probably a cloud with a question appeared in your mind: Why do not hand-write builders?
+
 A: 
 - I hate boilerplate code, and Java does not help.
 - I don't want to waste my time writting builder, I prefer to use this time to to implement things and fix issues.
