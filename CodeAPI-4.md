@@ -38,7 +38,7 @@ We will change the way you create dynamic invocations. (at this moment this is o
 
 ### Types change and CodeType Resolution
 
-This is described in #54 and #55. 
+This is described in [#54](https://github.com/JonathanxD/CodeAPI/issues/54) and [#55](https://github.com/JonathanxD/CodeAPI/issues/55).
 
 You do not need to wrap all `Class` instances into a `CodeType` using `CodeAPI.getJavaType` (which only exists for historical reasons) or `CodeTypes.getCodeType`. All `Type` will be converted to a `CodeType` internally. 
 
@@ -46,7 +46,7 @@ We also introduced `isAssignableFrom`, `getSuperclass`, `getInterfaces` and a `C
 
 ### Validation
 
-I'm not sure how this will be, but this will add validation of CodeAPI structures, some validations will be added directly to `init` of the `CodePart` others validations will be made by a `class` (extensible). See issue #47
+I'm not sure how this will be, but this will add validation of CodeAPI structures, some validations will be added directly to `init` of the `CodePart` others validations will be made by a `class` (extensible). See issue [#47](https://github.com/JonathanxD/CodeAPI/issues/47)
 
 ## Features after first snapshot
 
