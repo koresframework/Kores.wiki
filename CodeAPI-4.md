@@ -44,6 +44,10 @@ You do not need to wrap all `Class` instances into a `CodeType` using `CodeAPI.g
 
 We also introduced `isAssignableFrom`, `getSuperclass`, `getInterfaces` and a `CodeTypeResolver` which can resolve a `CodeType` to any type (Mainly to a `Class` or a `TypeElement`, but can be used to translate to any type). Obs: `isAssignableFrom`, `getSuperclass` and `getInterfaces` depends on the `CodeTypeResolver`.
 
+### Validation
+
+I'm not sure how this will be, but this will add validation of CodeAPI structures, some validations will be added directly to `init` of the `CodePart` others validations will be made by a `class` (extensible). See issue #47
+
 ## Features after first snapshot
 
 ### Generator changes
