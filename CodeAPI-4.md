@@ -16,17 +16,7 @@ We will periodically release `nightlies` and `snapshots`.
 
 ### Builders
 
-We are introducing builder classes implementation on top of Java Proxy, after a bunch of tries, I decided to write builder implementation on top of Proxy instead of concrete classes because the builder generator system of CodeAPI 3 is not public, then you can not contribute to the project since you are not able to generate builders for your classes. We planned to use `BuilderGenerator`, which is public and intended to be used in CodeAPI, but because of some problems that we found during implementation - kapt generating methods that is not needed, problems with wildcard that will be hard to resolve because kotlin generate strange java stubs (why Kotlin generate a method returning a `List<CodePart>` for properties of type `List<? extends CodePart>`?!, obs: it is not allowed in Java) - I decided to write a Proxy and cache `Method` to avoid method lookup.
-
-I know, after reading that, probably a cloud with a question appeared in your mind: Why do not hand-write builders?
-
-A: 
-- I hate boilerplate code, and Java does not help.
-- I don't want to waste my time writting builder, I prefer to use this time to to implement things and fix issues.
-- Builders, I don't know if I hate them or love them, the same obstacle appeared in CodeAPI 3 (pseudo-setters to builder), this is a problem of extensible data structure.
-- Avoid duplicated code.
-
-**If you have a better solution, open an issue and let me take a look**
+Now Builder classes are not automatically generated.
 
 ### Anonymous classes
 
@@ -63,18 +53,6 @@ I'm always looking for performance improvements, but I don't like premature opti
 
 # Builder Information
 
-If you are migrating from 3.0, in 4.0 builders are provided by a `BuilderProvider` (accessible from `CodeAPI.getBuilderProvider()`), to get a builder instance call `BuilderProvider.get` with the type of builder, for example:
-
-```java
-AnnotationDeclaration.Builder<AnnotationDeclaration, ?> builder = CodeAPI.getBuilderProvider().get(AnnotationDeclaration.Builder.class);
-```
-
-Probably the IDE will warn about unchecked assignment, I know about that, this is a problem with Java generics, to avoid this warning you could also call `AnnotationDeclaration.Builder.Companion.builder` method:
-
-```java
-AnnotationDeclaration.Builder.Companion.builder()
-```
-
-I will try to resolve this issue later, at the moment features and improvements are priority.
+If you are migrating from 3.0, you will need to change some codes to reference to new builder classes.
 
 **More info later**
