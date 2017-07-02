@@ -66,7 +66,7 @@ public static FieldDefinition defineFieldValueAsVariableValue(VariableRef ref) {
 }
 ```
 
-This code is bigger than the last, but if you eventually need more fields to be defined or need to change something, it is more faster (and the code is more organized).
+This code is bigger than the last, but if you eventually need more fields to be defined or need to change something, it is more faster and easy to do (and the code is more organized).
 
 We are constantly improving the way you write the code, at some point of `4.0.0` snapshots you will be able to do `Factories.parameter(ref)`, `Factories.accessVariable(ref)` and `FieldDeclaration.Builder.builder().base(ref)` which extracts the `type` and `name` from `VariableRef` (or `type`, `name`, `localization` and `target` from `FieldRef`).
 
