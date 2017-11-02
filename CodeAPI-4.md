@@ -10,7 +10,7 @@ We will periodically release `nightlies` and `snapshots`.
 
 - Nightlies: Unstable builds. This is not recommended to be used in production, nightly features are subject to change (and probably will be changed in the next `nightly` or `snapshot`)
 
-- Snapshots: Subject to be stable, and probably have more standardized features. We do not guarantee that these features will change before the release.
+- Snapshots: Subject to be stable, and probably have more standardized features. We do not guarantee that these features will not change before the release.
 
 ## Features before first snapshot
 
