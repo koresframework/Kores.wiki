@@ -2,4 +2,4 @@ The first execution of code generator may not be fast (≃ 2s on my machine), bu
 
 Performance is not the strongest aspect of Kores, most of the time the performance penality is due to class loading process, in **Bytecode generator**, the performance penality is due to **Bridge method generation process**.
 
-If you want to write a compiler on top of Kores, we heavily recommend you to keep it running in background, this will keep JVM warmed up and compilation process will be faster. See [Kores-CompilerUtils Service](https://github.com/JonathanxD/Kores-CompilerUtils/wiki/Service).
+If you want to write a compiler on top of Kores, we heavily recommend you to keep it running in background and reuse the running compiler, this will keep JVM warmed up and compilation process will be faster. See [Kores-CompilerUtils Service](https://github.com/JonathanxD/Kores-CompilerUtils/wiki/Service).
