@@ -57,7 +57,7 @@ A project only to experiment some things with Kores, like [Dynamic Dispatch](htt
 
 Generator of Java [builder](https://en.wikipedia.org/wiki/Builder_pattern) classes at compile-time using Kores.
 
-### [EventSys](https://github.com/JonathanxD/EventSys)
+### [EventSys](https://github.com/ProjectSandstone/EventSys)
 
 Property based event generation system, Kores is used to generate event implementation, factory interfaces with annotations, factory implementations and zero overhead event listeners. See [EDD (Event Driven Development)](https://en.wikipedia.org/wiki/Event-driven_programming).
 
