@@ -8,7 +8,7 @@ This is the JVM bytecode generator module of Kores, this project "compiles" Kore
 
 ### [Kores-SourceWriter](https://github.com/JonathanxD/Kores-SourceWriter)
 
-This is the Java Source generator module of Kores, this project "compiles" Kores instructions to JVM bytecode.
+This is the Java Source generator module of Kores, this project "compiles" Kores instructions to Java source code.
 
 ### [Kores-BytecodeReader](https://github.com/JonathanxD/Kores-BytecodeReader)
 
