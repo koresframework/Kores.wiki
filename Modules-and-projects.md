@@ -61,3 +61,6 @@ Generator of Java [builder](https://en.wikipedia.org/wiki/Builder_pattern) class
 
 Property based event generation system, Kores is used to generate event implementation, factory interfaces with annotations, factory implementations and zero overhead event listeners. See [EDD (Event Driven Development)](https://en.wikipedia.org/wiki/Event-driven_programming).
 
+### [Interoute](https://github.com/JonathanxD/Interoute)
+
+Interface routing framework which could be used to route interface method invocations to REST requests. Kores is used to generate router interface implementation and provide flexibility to implement routing logic.
